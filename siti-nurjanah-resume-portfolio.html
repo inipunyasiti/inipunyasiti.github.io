@@ -425,6 +425,32 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .t1{grid-column:3;grid-row:1}.t2{grid-column:2;grid-row:2}.t3{grid-column:3;grid-row:2}
 @media (max-width:760px){.sw{grid-template-columns:1fr 1fr}.sw-stage{grid-column:1/-1;grid-row:auto;min-height:420px}.sw-stage h2{white-space:normal}.sw-txt-a{grid-column:1/-1;grid-row:auto}.t1,.t2,.t3{grid-column:auto;grid-row:auto}.t3{grid-column:1/-1;aspect-ratio:2/1}.sw-txt-b{display:none}.sw-small{left:auto;right:0;bottom:4%;height:30%}.sw-big{height:82%}}
 </style>
+<style id="pageant">
+/* contact slide: 60s magazine spread, black-and-white photo, yellow page, red face */
+.back.pageant{background:#121212;padding:0;gap:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(92vh,780px);overflow:hidden;color:#111}
+.pg-left{position:relative;background:#222;min-height:520px}
+.pg-main{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 0;filter:contrast(1.05)}
+.pg-blob{position:absolute;right:3%;width:54%;top:40%;background:#F4DC1A;padding:clamp(18px,2.6vw,34px) clamp(18px,2.8vw,40px);border-radius:46% 54% 40% 60% / 38% 42% 58% 62%;text-align:center}
+.pg-blob p{margin:0;font-family:"Inter",Arial,sans-serif;font-weight:800;font-size:clamp(15px,1.55vw,21px);line-height:1.18;letter-spacing:-.01em;color:#111}
+.pg-blob b{display:block;margin-top:.35em;font-weight:900;text-transform:uppercase;font-size:1.12em}
+.pg-right{background:#F4DC1A;padding:clamp(18px,2.6vw,34px);display:flex;flex-direction:column;gap:12px}
+.pg-shapes{display:grid;grid-template-columns:1fr .8fr 1.25fr;grid-template-rows:auto auto;gap:12px;align-items:center}
+.pg-shapes img{display:block;width:100%;object-fit:cover;filter:none}
+.sh-circle{aspect-ratio:1;border-radius:50%}
+.sh-tri{aspect-ratio:3/4;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.sh-stripes{grid-column:3;grid-row:1/3;aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative}
+.sh-stripes img{height:100%}
+.sh-stripes::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 34px,#F4DC1A 34px 42px)}
+.sh-rect{grid-column:1/3;aspect-ratio:3/1}
+.pg-cap{margin:0;align-self:flex-end;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:12px}
+.pg-body{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.pg-text{margin:0;font-weight:400;font-family:Georgia,"Times New Roman",serif;font-size:clamp(14px,1.15vw,16px);line-height:1.38;color:#111;text-align:justify;hyphens:auto}
+.pg-drop{float:left;font-family:Georgia,"Times New Roman",serif;font-size:4.6em;line-height:.8;margin:.04em .08em 0 0;font-weight:700}
+.pg-contact{display:flex;flex-wrap:wrap;gap:8px}
+.pg-contact span,.pg-contact a{font-family:"Inter",Arial,sans-serif;font-weight:700;font-size:13px;border:1.5px solid #111;padding:8px 12px;color:#111;text-decoration:none}
+.pg-contact a:hover{background:#111;color:#F4DC1A}
+@media (max-width:860px){.pg-blob{width:auto;left:5%;right:5%;top:auto;bottom:5%}.back.pageant{grid-template-columns:1fr}.pg-left{min-height:clamp(420px,110vw,620px)}}
+</style>
 </head>
 <body>
 
@@ -704,15 +730,28 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   </section>
 
   <!-- BACK COVER -->
-  <section class="back" id="back">
-    <span class="mono">P.30 · Next issue</span>
-    <h2>STARRING:<br>YOUR BRAND.</h2>
-    <p>Open to design, content and digital marketing roles. Remote-ready.</p>
-    <div class="row">
-      <span>inipunyasiti@gmail.com</span>
-      <span>+62 812-2981-0288</span>
-      <a href="https://www.linkedin.com/in/inipunyasiti/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="https://www.instagram.com/aintcherrycandy/" target="_blank" rel="noopener">@aintcherrycandy ↗</a>
+  <section class="back pageant" id="back" aria-label="Contact">
+    <div class="pg-left">
+      <img class="pg-main" src="w/me-main.webp" alt="Siti holding her cat, face covered by a red circle">
+      <div class="pg-blob"><p>Siti Nurjanah, the overthinker of why people click, invites you to hire a designer who writes, a writer who designs and a marketer who reads the numbers after. Next issue, <b>STARRING: YOUR BRAND.</b></p></div>
+    </div>
+    <div class="pg-right">
+      <div class="pg-shapes">
+        <img class="sh-circle" src="w/me-cat.webp" alt="" loading="lazy">
+        <img class="sh-tri" src="w/me-tri.webp" alt="" loading="lazy">
+        <div class="sh-stripes"><img src="w/me-stripes.webp" alt="" loading="lazy"></div>
+        <img class="sh-rect" src="w/me-room.webp" alt="" loading="lazy">
+      </div>
+      <p class="pg-cap">Photographed at home, with the cat</p>
+      <div class="pg-body">
+        <p class="pg-text"><span class="pg-drop">S</span>iti Nurjanah, physics grad turned marketer, designs the posts, writes the captions, runs the ads and reads the numbers after. Twenty brands so far: coffee, padel, interiors, tech, wellness and hospitality. She is open to design, content and digital marketing roles and is remote-ready. The work day starts whenever the brief lands.</p>
+        <div class="pg-contact">
+          <span>inipunyasiti@gmail.com</span>
+          <span>+62 812-2981-0288</span>
+          <a href="https://www.linkedin.com/in/inipunyasiti/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://www.instagram.com/aintcherrycandy/" target="_blank" rel="noopener">@aintcherrycandy ↗</a>
+        </div>
+      </div>
     </div>
   </section>
 
