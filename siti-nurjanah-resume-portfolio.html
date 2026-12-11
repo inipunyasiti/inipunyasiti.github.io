@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1160">
-<meta name="description" content="Siti Nurjanah: graphic designer and digital marketer based in Bali. Resume and portfolio.">
+<meta name="description" content="Siti Nurjanah: graphic designer and digital marketer. Resume and portfolio.">
 <title>Siti Nurjanah</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -369,6 +369,37 @@ footer{color:#8c8a85;padding:8px 4px}
 footer.mono{color:#8c8a85}
 @media (max-width:600px){.micro{grid-template-columns:1fr 1fr}.micro span:nth-child(2){display:none}.cover-top{grid-template-columns:1fr 1fr}.cover-top span:nth-child(2){display:none}}
 </style>
+<style id="edgy">
+/* edgy pass: square corners, image-led cards, grain, cat cursor */
+:root{--moss:#4F6E3A}
+html,body{cursor:url(w/cat-cursor.png) 8 8,auto}
+a,button,[data-id],summary,label{cursor:url(w/cat-cursor.png) 8 8,pointer}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cat-follow{position:fixed;left:0;top:0;width:96px;pointer-events:none;z-index:60;will-change:transform;transition:opacity .2s;opacity:0}
+.cat-follow.on{opacity:1}
+@media (hover:none),(pointer:coarse){.cat-follow{display:none}}
+.lbl,.feedbar button,.feedmore,.back .row span,.back .row a,#flb .bar button,.reading .y{border-radius:0!important}
+.sticker{border-radius:0;transform:rotate(-7deg);width:auto;aspect-ratio:auto;padding:14px 16px;font-size:clamp(20px,2.2vw,28px);line-height:.9;animation:none!important}
+.kicker .pg{display:none}
+.toc .n{visibility:hidden;min-width:8px}
+.spread>h2{text-transform:uppercase}
+.art.pic{background:linear-gradient(180deg,rgba(10,10,10,.15),rgba(10,10,10,.72)),var(--img) center/cover;color:var(--paper);min-height:230px}
+.art.pic .lbl{color:var(--paper);border-color:var(--paper)}
+.art.pic .lbl.solid{background:var(--paper);color:var(--ink)}
+.art.pic .no{color:var(--paper)}
+.feat{background:#fff}
+.selwork{background:var(--moss);color:var(--paper);margin:0 0 18px;padding:clamp(22px,3.4vw,44px);position:relative;overflow:hidden}
+.selwork .micro{color:#E9E37A}
+.selwork h2{font-family:var(--f-mast);font-weight:900;letter-spacing:-.055em;font-size:clamp(70px,13vw,190px);line-height:.8;margin:0 0 -0.12em;position:relative;z-index:2;color:#fff;mix-blend-mode:normal}
+.selgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,.8fr);gap:10px;align-items:end}
+.selgrid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.selgrid img:nth-child(2){aspect-ratio:3/4}
+.selgrid img:nth-child(3){transform:translateY(-28px)}
+.selnote{margin:0;font-weight:700;text-transform:uppercase;font-size:11.5px;line-height:1.35;letter-spacing:.02em;color:#E9E37A;align-self:start}
+@media (max-width:760px){.selgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.selgrid img:nth-child(3){transform:none}.selnote{grid-column:1/-1}}
+.cover .cl b{color:var(--ink)}
+.facts{border-radius:0}
+</style>
 </head>
 <body>
 
@@ -377,7 +408,7 @@ footer.mono{color:#8c8a85}
 
   <!-- COVER -->
   <header class="cover">
-    <div class="cover-top mono"><span>Vol. 26 · Oct 2026</span><span>Resume + Portfolio issue</span><span>Free for recruiters</span></div>
+    <div class="cover-top mono"><span>Siti Nurjanah / Portfolio 2026</span><span>Design · Content · Ads · SEO</span><span>@inipunyasiti</span></div>
     <div>
       <h1 class="mast">SITI</h1>
       <div class="mast-sub"><span class="jp">NURJANAH</span><span class="tag">Design · Content · Ads · SEO</span></div>
@@ -390,12 +421,24 @@ footer.mono{color:#8c8a85}
         <p class="cl"><b>3</b>brands, 1 creative lead: a coffee chain, a padel club and an interiors label.</p>
       </div>
       <div class="cover-right">
-        <div class="sticker">HIRE<br>ME!<small>Based in Bali</small></div>
-        <p class="cl">Special: why "make it pop" isn't feedback</p>
-        <div class="barcode" aria-hidden="true"><i style="width:3px"></i><i style="width:1px"></i><i style="width:2px"></i><i style="width:1px"></i><i style="width:3px"></i><i style="width:1px"></i><i style="width:1px"></i><i style="width:2px"></i><i style="width:3px"></i><i style="width:1px"></i><i style="width:2px"></i><i style="width:1px"></i><i style="width:3px"></i><i style="width:2px"></i><i style="width:1px"></i><i style="width:3px"></i></div>
+        <div class="sticker">OPEN<br>TO WORK</div>
       </div>
     </div>
   </header>
+
+
+  <!-- SELECTED WORK -->
+  <section class="selwork" aria-label="Selected work">
+    <div class="micro"><span>Siti Nurjanah / Selected work</span><span>2024 – 2026</span><span>@inipunyasiti</span></div>
+    <h2>SELECTED<br>WORK</h2>
+    <div class="selgrid">
+      <img src="w/j012.webp" alt="Jogja Padel Showdown poster" loading="lazy">
+      <img src="w/m022.webp" alt="Majja Decospace material launch" loading="lazy">
+      <img src="w/u005.webp" alt="Arya Ubud Sport Center poster" loading="lazy">
+      <img src="w/n096.webp" alt="Nabe Coffee menu launch" loading="lazy">
+      <p class="selnote">Posters, carousels, Reels and ad creatives for twenty brands: coffee, padel, interiors, tech, wellness and hospitality. Every piece below is real, posted and linked.</p>
+    </div>
+  </section>
 
   <!-- EDITOR'S NOTE -->
   <section class="editor">
@@ -408,7 +451,7 @@ footer.mono{color:#8c8a85}
     <div class="facts">
       <img class="me" src="profile%20pic.jpg" alt="Siti Nurjanah" onerror="this.remove()">
       <div><span class="mono">Name</span><span>Siti Nurjanah</span></div>
-      <div><span class="mono">Base</span><span>Bali, Indonesia</span></div>
+      <div><span class="mono">Base</span><span>Indonesia · remote</span></div>
       <div><span class="mono">Now</span><span>Monolit Labs</span></div>
       <div><span class="mono">Email</span><span><span id="email">inipunyasiti@gmail.com</span><button class="copy" id="copyEmail" type="button">Copy</button></span></div>
       <div><span class="mono">Phone</span><span>+62 812-2981-0288</span></div>
@@ -438,7 +481,7 @@ footer.mono{color:#8c8a85}
 
     <div class="feats">
       <article class="feat full">
-        <div class="art yellow"><span class="no mono">No.01</span>
+        <div class="art yellow pic" style="--img:url(w/kosny-2.webp)"><span class="no mono">No.01</span>
           <span class="lbl solid">Google Ads</span><span class="lbl solid">Meta Ads</span><span class="lbl">Creative testing</span><span class="lbl">Reporting</span><span class="lbl">Client decks</span></div>
         <div class="txt">
           <div class="where">Kosny · Freelance · until Oct 2026</div>
@@ -449,7 +492,7 @@ footer.mono{color:#8c8a85}
         </div>
       </article>
       <article class="feat">
-        <div class="art red"><span class="no mono">No.02</span>
+        <div class="art red pic" style="--img:url(w/o013.webp)"><span class="no mono">No.02</span>
           <span class="lbl">Social posts</span><span class="lbl">Ad creatives</span><span class="lbl">Brand materials</span><span class="lbl">Meta Ads</span>
           </div>
         <div class="txt">
@@ -476,7 +519,7 @@ footer.mono{color:#8c8a85}
       </article>
 
       <article class="feat third">
-        <div class="art blue"><span class="no mono">No.04</span>
+        <div class="art blue pic" style="--img:url(w/n002.webp)"><span class="no mono">No.04</span>
           <div class="stat"><span class="huge">×3</span><span class="cap">brands at once</span></div></div>
         <div class="txt">
           <div class="where">Sep 2025 – Apr 2026</div>
@@ -486,7 +529,7 @@ footer.mono{color:#8c8a85}
       </article>
 
       <article class="feat third">
-        <div class="art pink"><span class="no mono">No.05</span>
+        <div class="art pink pic" style="--img:url(w/t053.webp)"><span class="no mono">No.05</span>
           <div class="stat"><span class="huge">26K</span><span class="cap">monthly engagement, 0 ads</span></div></div>
         <div class="txt">
           <div class="where">Toko Buku Yang Tau · 2025</div>
@@ -507,7 +550,7 @@ footer.mono{color:#8c8a85}
       </article>
 
       <article class="feat">
-        <div class="art pink"><span class="no mono">No.07</span>
+        <div class="art pink pic" style="--img:url(w/f003.webp)"><span class="no mono">No.07</span>
           <div class="stat"><span class="huge">14</span><span class="cap">creative briefs</span></div>
           <span class="lbl">Eryka + Kedai · 7</span><span class="lbl">FerbeTech · 7</span></div>
         <div class="txt">
@@ -518,7 +561,7 @@ footer.mono{color:#8c8a85}
       </article>
 
       <article class="feat">
-        <div class="art blue"><span class="no mono">No.08</span>
+        <div class="art blue pic" style="--img:url(w/q001.webp)"><span class="no mono">No.08</span>
           <div class="stat"><span class="huge">10K</span><span class="cap">monthly visitors</span></div>
           <div class="stat"><span class="huge">+30%</span><span class="cap">engagement</span></div></div>
         <div class="txt">
@@ -592,7 +635,7 @@ footer.mono{color:#8c8a85}
         </ul>
         <p class="links"><a href="https://optima-media.asia/author/siti-nurjanah/" target="_blank" rel="noopener">Optima author page ↗</a> <a href="https://campusnet.news/author/siti-nurjanah/" target="_blank" rel="noopener">CampusNet articles ↗</a> <a href="https://dietpartner.id/kreasi-mie-instan-ala-juri-culinary-class-netflix-ahn-sung-jae/" target="_blank" rel="noopener">DietPartner sample ↗</a> <a href="https://www.instagram.com/optima.mediaa/" target="_blank" rel="noopener">@optima.mediaa ↗</a></p>
       </div></div>
-      <div class="item"><span class="idx">08</span><div><h3>Freelance Copy &amp; Social</h3><div class="org">Bali hospitality &amp; lifestyle</div><div class="date">Nov – Dec 2024</div><p>Arya Ubud Sport Centre, Avirtech, Baba Loft, Cook &amp; Baker, Kokobum, Masakali Retreat, Solara Villa.</p></div></div>
+      <div class="item"><span class="idx">08</span><div><h3>Freelance Copy &amp; Social</h3><div class="org">Hospitality &amp; lifestyle brands</div><div class="date">Nov – Dec 2024</div><p>Arya Ubud Sport Centre, Avirtech, Baba Loft, Cook &amp; Baker, Kokobum, Masakali Retreat, Solara Villa.</p></div></div>
       <div class="item"><span class="idx">09</span><div><h3>Copywriter Intern</h3><div class="org">Jogja Painting</div><div class="date">Feb – May 2023</div><p>Ad copy that lifted social engagement 15%.</p></div></div>
       <div class="item"><span class="idx">10</span><div><h3>Quality Assurance Intern</h3><div class="org">PT Nanosense Instrumen Indonesia</div><div class="date">Feb – Jun 2023</div><p>Materials testing, troubleshooting and documentation.</p></div></div>
     </div>
@@ -636,17 +679,16 @@ footer.mono{color:#8c8a85}
   <section class="back" id="back">
     <span class="mono">P.30 · Next issue</span>
     <h2>STARRING:<br>YOUR BRAND.</h2>
-    <p>Open to design, content and digital marketing roles, remote or in Bali.</p>
+    <p>Open to design, content and digital marketing roles. Remote-ready.</p>
     <div class="row">
       <span>inipunyasiti@gmail.com</span>
       <span>+62 812-2981-0288</span>
       <a href="https://www.linkedin.com/in/inipunyasiti/" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="https://www.instagram.com/aintcherrycandy/" target="_blank" rel="noopener">@aintcherrycandy ↗</a>
     </div>
-    <span class="hand">see you on the next page :)</span>
   </section>
 
-  <footer class="mono"><span>Siti Nurjanah · Bali</span><span>Vol. 26 · Oct 2026</span></footer>
+  <footer class="mono"><span>© Siti Nurjanah 2026</span><span>@inipunyasiti</span></footer>
 </div>
 
 <script>
@@ -698,11 +740,19 @@ render();
 document.querySelectorAll('.editor,.contents,.spread').forEach(function(sec){
   var name=(sec.querySelector('h2')||{}).textContent||'';
   if(sec.classList.contains('editor'))name="Editor's note";
-  var t=document.createElement('div');t.className='micro';t.innerHTML='<span>Siti Nurjanah</span><span></span><span>Portfolio / 2026</span>';t.children[1].textContent=name.replace(/\s+/g,' ').trim();
+  var t=document.createElement('div');t.className='micro';t.innerHTML='<span>Siti Nurjanah</span><span></span><span>@inipunyasiti</span>';t.children[1].textContent=name.replace(/\s+/g,' ').trim();
   sec.insertBefore(t,sec.firstChild);
-  var b=document.createElement('div');b.className='micro bot';b.innerHTML='<span>inipunyasiti.github.io</span><span>Design · Content · Ads · SEO</span><span>Based in Bali</span>';
+  var b=document.createElement('div');b.className='micro bot';b.innerHTML='<span>inipunyasiti.github.io</span><span>Design · Content · Ads · SEO</span><span>2026</span>';
   if(sec.classList.contains('spread'))sec.appendChild(b);
 });
+</script>
+<script>
+{const c=document.createElement('img');c.src='w/cat-sticker.png';c.alt='';c.className='cat-follow';document.body.appendChild(c);
+let x=-200,y=-200,tx=-200,ty=-200;
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=e.clientX+18;ty=e.clientY+14;c.classList.add('on')});
+document.addEventListener('mouseleave',()=>c.classList.remove('on'));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function f(){x+=(tx-x)*(reduce?1:.18);y+=(ty-y)*(reduce?1:.18);c.style.transform=`translate(${x}px,${y}px) rotate(${Math.max(-12,Math.min(12,(tx-x)*.15))}deg)`;requestAnimationFrame(f)})();}
 </script>
 </body>
 </html>
