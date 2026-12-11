@@ -454,6 +454,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .pg-contact{display:flex;flex-wrap:wrap;gap:8px}
 .pg-contact span,.pg-contact a{font-family:"Inter",Arial,sans-serif;font-weight:700;font-size:13px;border:1.5px solid #111;padding:8px 12px;color:#111;text-decoration:none}
 .pg-contact a:hover{background:#111;color:#F4DC1A}
+.pg-right{justify-content:center;gap:clamp(16px,2vw,26px);padding:clamp(24px,4vw,64px)}
+.pg-lead{margin:0;max-width:30em;font-family:"Inter",Arial,sans-serif;font-weight:700;font-size:clamp(15px,1.4vw,19px);line-height:1.3;color:#111}
+.pg-star{margin:0;font-family:var(--f-mast);font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.86;font-size:clamp(44px,5.6vw,88px)!important;color:#111!important;white-space:normal}
 @media (max-width:860px){.pg-blob{width:auto;left:5%;right:5%;top:auto;bottom:5%}.back.pageant{grid-template-columns:1fr}.pg-left{min-height:clamp(420px,110vw,620px)}}
 </style>
 </head>
@@ -728,24 +731,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   <section class="back pageant" id="back" aria-label="Contact">
     <div class="pg-left">
       <img class="pg-main" src="w/me-main.webp" alt="Siti holding her cat, face covered by a red circle">
-      <div class="pg-blob"><p>Siti Nurjanah, the overthinker of why people click, invites you to hire a designer who writes, a writer who designs and a marketer who reads the numbers after. Next issue, <b>STARRING: YOUR BRAND.</b></p></div>
     </div>
     <div class="pg-right">
-      <div class="pg-shapes">
-        <img class="sh-circle" src="w/me-cat.webp" alt="" loading="lazy">
-        <img class="sh-tri" src="w/me-tri.webp" alt="" loading="lazy">
-        <div class="sh-stripes"><img src="w/me-stripes.webp" alt="" loading="lazy"></div>
-        <img class="sh-rect" src="w/me-room.webp" alt="" loading="lazy">
-      </div>
-      <p class="pg-cap">Photographed at home, with the cat</p>
-      <div class="pg-body">
-        <p class="pg-text"><span class="pg-drop">S</span>iti Nurjanah, physics grad turned marketer, designs the posts, writes the captions, runs the ads and reads the numbers after. Twenty brands so far: coffee, padel, interiors, tech, wellness and hospitality. She is open to design, content and digital marketing roles and is remote-ready. The work day starts whenever the brief lands.</p>
-        <div class="pg-contact">
-          <span>inipunyasiti@gmail.com</span>
-          <span>+62 812-2981-0288</span>
-          <a href="https://www.linkedin.com/in/inipunyasiti/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://www.instagram.com/aintcherrycandy/" target="_blank" rel="noopener">@aintcherrycandy ↗</a>
-        </div>
+      <p class="pg-lead">Siti Nurjanah, the overthinker of why people click, invites you to hire a designer who writes, a writer who designs and a marketer who reads the numbers after. Next issue,</p>
+      <h2 class="pg-star">Starring:<br>your brand.</h2>
+      <div class="pg-contact">
+        <span>inipunyasiti@gmail.com</span>
+        <span>+62 812-2981-0288</span>
+        <a href="https://www.linkedin.com/in/inipunyasiti/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.instagram.com/aintcherrycandy/" target="_blank" rel="noopener">@aintcherrycandy ↗</a>
       </div>
     </div>
   </section>
