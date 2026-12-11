@@ -441,6 +441,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .art.abs .lbl.solid{background:#141414;color:#FDFB07;border-color:#141414}
 .art.abs .note{color:#141414}
 </style>
+<style id="catsway">
+/* cover kitten sways left and right */
+@keyframes catSway{0%,100%{transform:translateX(-3%) rotate(-1.5deg) scale(1.1)}50%{transform:translateX(3%) rotate(1.5deg) scale(1.1)}}
+.cover-cat{transform-origin:50% 100%;animation:catSway 3.6s ease-in-out infinite;will-change:transform}
+header:has(.cover-cat){overflow:hidden}
+@media (prefers-reduced-motion:reduce){.cover-cat{animation:none}}
+</style>
 <style id="face">
 /* writing spread: 80s magazine, brush paint, vertical title */
 .face{position:relative;background:#F7F3EA;color:#141414;margin:0 0 18px;aspect-ratio:1200/760;overflow:hidden;font-family:"Inter",Arial,sans-serif}
