@@ -441,18 +441,17 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .fc-col2{left:59.5%;top:58%;width:17.5%}
 .fc-col h3{margin:0 0 .7em;font-family:var(--f-mast);font-weight:900;font-size:1.05em;letter-spacing:.02em}
 .fc-drop{float:left;font-family:var(--f-mast);font-weight:900;font-size:3.6em;line-height:.8;margin:.05em .08em 0 0}
-.fc-cards{position:absolute;left:77.5%;top:55%;width:12%;display:flex;flex-direction:column;gap:8px;z-index:2}
-.fc-card{display:flex;flex-direction:column;gap:5px;background:#141414;color:#F7F3EA;text-decoration:none;padding:10px 11px 11px;border-left:6px solid #F0A01C;transition:transform .2s}
-.fc-card2{border-left-color:#D2251C}
-.fc-card:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 #F4DC1A}
-.fc-k{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#F4DC1A}
-.fc-card b{font-family:var(--f-mast);font-weight:900;font-size:clamp(14px,1.4vw,20px);line-height:1}
-.fc-s{font-size:clamp(9px,.78vw,11px);line-height:1.3;opacity:.85}
-.fc-go{font-size:11px;font-weight:800;color:#F4DC1A}
+.fc-cards{position:absolute;left:78%;top:48%;width:11.5%;display:flex;flex-direction:column;gap:10px;z-index:2}
+.fc-card{display:flex;flex-direction:column;align-items:flex-start;gap:1px;color:#141414;text-decoration:none}
+.fc-card img{display:block;width:100%;height:auto;margin-bottom:4px;transition:transform .25s}
+.fc-card:hover img{transform:rotate(-5deg) scale(1.05)}
+.fc-k{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.fc-go{font-family:var(--f-mast);font-weight:900;font-size:clamp(12px,1.05vw,15px);line-height:1.05;color:#D2251C}
+.fc-card2 .fc-go{color:#141414;background:#F4DC1A;padding:1px 4px;margin-left:-4px}
 .fc-title{position:absolute;right:1.2%;top:2%;bottom:3%;margin:0;display:flex;gap:.04em;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--f-mast);font-weight:900;letter-spacing:-.02em;line-height:.82;z-index:2;font-size:clamp(40px,7.2vw,104px)}
 .fc-t1{color:#9BD23A;filter:url(#fcBrush)}
 .fc-t2{color:#8C8C8C;font-size:.62em;align-self:flex-start}
-.fc-folio{position:absolute;right:11%;bottom:2.2%;font-size:10px;font-weight:900;letter-spacing:.04em;z-index:2}
+.fc-folio{position:absolute;left:59.5%;bottom:2.2%;font-size:10px;font-weight:900;letter-spacing:.04em;z-index:2}
 @media (max-width:860px){
 .face{aspect-ratio:auto;padding:64vw 18px 24px;display:flex;flex-direction:column;gap:16px}
 .fc-paint{height:62vw}
@@ -460,7 +459,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .fc-intro{color:#141414;background:#F4DC1A;padding:12px 14px;font-size:14px;text-align:left}
 .fc-col{font-size:13px;text-align:left}
 .fc-title{position:static;order:-1;writing-mode:horizontal-tb;transform:none;flex-direction:column;font-size:17vw;line-height:.86}.fc-t2{font-size:.5em}
-.fc-folio{align-self:flex-end}
+.fc-folio{align-self:flex-end}.fc-cards{flex-direction:row;gap:14px}.fc-card{flex:1}
 }
 </style>
 <style id="pageant">
@@ -819,16 +818,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 
     <div class="fc-cards">
       <a class="fc-card" href="https://inipunyasiti.wordpress.com" target="_blank" rel="noopener">
+        <img src="w/cat-red.webp" alt="Red halftone cat" loading="lazy">
         <span class="fc-k">WordPress · Blog</span>
-        <b>Inipunyasiti</b>
-        <span class="fc-s">Thought of human being. Latest: <i>Shy Girl by Mia Ballar</i>, Apr 2026.</span>
-        <span class="fc-go">Read the blog ↗</span>
+        <span class="fc-go">Inipunyasiti ↗</span>
       </a>
       <a class="fc-card fc-card2" href="https://medium.com/@inipunyasiti" target="_blank" rel="noopener">
-        <span class="fc-k">Medium · @inipunyasiti</span>
-        <b>10+ stories</b>
-        <span class="fc-s">PADRE · NORTH · JOYRIDE · Too Much ESPRESSO · Whirr and Vanish</span>
-        <span class="fc-go">Read on Medium ↗</span>
+        <img src="w/cat-yellow.webp" alt="Yellow halftone cat" loading="lazy">
+        <span class="fc-k">Medium · 10+ stories</span>
+        <span class="fc-go">@inipunyasiti ↗</span>
       </a>
     </div>
 
