@@ -430,6 +430,39 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .sw-txt-b{font-size:14px;max-width:none}
 @media (max-width:760px){.sw-txt-a{display:none}.sw-txt-b{display:block!important;right:0;top:6px;bottom:auto;font-size:12px}}
 </style>
+<style id="face">
+/* writing spread: 80s magazine, brush paint, vertical title */
+.face{position:relative;background:#F7F3EA;color:#141414;margin:0 0 18px;aspect-ratio:1200/760;overflow:hidden;font-family:"Inter",Arial,sans-serif}
+.fc-paint{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fc-intro{position:absolute;left:9%;top:57%;width:21%;margin:0;color:#F4DC1A;font-weight:800;font-size:clamp(11px,1.12vw,15px);line-height:1.28;text-align:justify;z-index:2}
+.fc-col{position:absolute;z-index:2;font-size:clamp(9.5px,.86vw,12px);line-height:1.38;text-align:justify;hyphens:auto}
+.fc-col p{margin:0 0 .6em}
+.fc-col1{left:37%;top:55%;width:20%}
+.fc-col2{left:59.5%;top:58%;width:17.5%}
+.fc-col h3{margin:0 0 .7em;font-family:var(--f-mast);font-weight:900;font-size:1.05em;letter-spacing:.02em}
+.fc-drop{float:left;font-family:var(--f-mast);font-weight:900;font-size:3.6em;line-height:.8;margin:.05em .08em 0 0}
+.fc-cards{position:absolute;left:77.5%;top:55%;width:12%;display:flex;flex-direction:column;gap:8px;z-index:2}
+.fc-card{display:flex;flex-direction:column;gap:5px;background:#141414;color:#F7F3EA;text-decoration:none;padding:10px 11px 11px;border-left:6px solid #F0A01C;transition:transform .2s}
+.fc-card2{border-left-color:#D2251C}
+.fc-card:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 #F4DC1A}
+.fc-k{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#F4DC1A}
+.fc-card b{font-family:var(--f-mast);font-weight:900;font-size:clamp(14px,1.4vw,20px);line-height:1}
+.fc-s{font-size:clamp(9px,.78vw,11px);line-height:1.3;opacity:.85}
+.fc-go{font-size:11px;font-weight:800;color:#F4DC1A}
+.fc-title{position:absolute;right:1.2%;top:2%;bottom:3%;margin:0;display:flex;gap:.04em;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--f-mast);font-weight:900;letter-spacing:-.02em;line-height:.82;z-index:2;font-size:clamp(40px,7.2vw,104px)}
+.fc-t1{color:#9BD23A;filter:url(#fcBrush)}
+.fc-t2{color:#8C8C8C;font-size:.62em;align-self:flex-start}
+.fc-folio{position:absolute;right:11%;bottom:2.2%;font-size:10px;font-weight:900;letter-spacing:.04em;z-index:2}
+@media (max-width:860px){
+.face{aspect-ratio:auto;padding:64vw 18px 24px;display:flex;flex-direction:column;gap:16px}
+.fc-paint{height:62vw}
+.fc-intro,.fc-col,.fc-cards,.fc-folio{position:static;width:auto}
+.fc-intro{color:#141414;background:#F4DC1A;padding:12px 14px;font-size:14px;text-align:left}
+.fc-col{font-size:13px;text-align:left}
+.fc-title{position:static;order:-1;writing-mode:horizontal-tb;transform:none;flex-direction:column;font-size:17vw;line-height:.86}.fc-t2{font-size:.5em}
+.fc-folio{align-self:flex-end}
+}
+</style>
 <style id="pageant">
 /* contact slide: 60s magazine spread, black-and-white photo, yellow page, red face */
 .back.pageant{background:#121212;padding:0;gap:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(92vh,780px);overflow:hidden;color:#111}
@@ -737,6 +770,72 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   </section>
 
   <!-- BACK COVER -->
+  <section class="face" id="writing" aria-label="Writing: WordPress and Medium">
+    <svg class="fc-paint" viewBox="0 0 1200 760" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <filter id="fcRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.09" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+        <filter id="fcStreak" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.004 0.22" numOctaves="2" seed="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.38" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="c"/><feTurbulence type="fractalNoise" baseFrequency="0.03 0.08" numOctaves="2" seed="9" result="d"/><feDisplacementMap in="c" in2="d" scale="18"/></filter>
+        <filter id="fcBrush"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+      </defs>
+      <g filter="url(#fcStreak)">
+        <path fill="#F0A01C" d="M560 0H1010L990 70 900 60 820 95 700 70 600 110Z"/>
+        <path fill="#141414" d="M500 150C620 95 760 80 900 95S1080 120 1110 170L1120 330 1060 290 1010 360 960 280 900 350 850 290 790 360 740 300 690 370 640 300 590 350 540 290Z"/>
+        <path fill="#D2251C" d="M40 120 120 220 150 60 230 230 300 110 330 260 420 170 400 320 520 300 430 400 540 470 420 500 470 610 360 560 340 700 270 590 200 740 170 600 60 690 90 560 0 560 0 200Z"/>
+        <path fill="#D2251C" d="M520 360 580 250 620 360 680 240 720 360 790 230 830 360 900 220 940 350 1000 210 1050 340 1110 250 1140 380 1080 420 520 420Z"/>
+      </g>
+      <g filter="url(#fcStreak)" opacity=".95">
+        <path fill="#F4DC1A" d="M60 260C120 200 180 210 220 240S290 330 250 380 170 420 120 380 30 320 60 260Z"/>
+        <path fill="#F4DC1A" d="M240 120 330 60 380 150 300 210Z"/>
+        <path fill="#F4DC1A" d="M300 330 470 250 520 330 360 430Z"/>
+        <path fill="#F4DC1A" d="M330 620 520 560 560 610 380 680Z"/>
+      </g>
+      <g fill="none" stroke="#141414" stroke-linecap="round" filter="url(#fcBrush)">
+        <path stroke-width="14" d="M150 210 230 40 300 200M185 140H275"/>
+        <path stroke-width="12" d="M90 160 470 110M330 70 560 300"/>
+        <path stroke-width="12" d="M200 700 420 420 330 740"/>
+        <path stroke-width="10" d="M470 300 610 230M540 250 600 330"/>
+        <path stroke-width="11" d="M690 180 760 330 800 170M720 250 790 260"/>
+        <path stroke-width="9" d="M60 410 300 520 120 620"/>
+      </g>
+      <g fill="#141414">
+        <rect x="440" y="44" width="140" height="10"/><rect x="600" y="38" width="10" height="40"/>
+        <rect x="660" y="44" width="300" height="10"/>
+        <rect x="110" y="415" width="150" height="10"/><rect x="110" y="590" width="150" height="10"/>
+      </g>
+    </svg>
+
+    <p class="fc-intro">Off the clock, Siti writes. Essays, poems and short fiction about women, movies, coffee and the odd business of being a person. Two homes: a WordPress blog and Medium. Read slow. See words. Go find your own!</p>
+
+    <div class="fc-col fc-col1">
+      <h3>THE WRITING GETS ITS TURN</h3>
+      <p><span class="fc-drop">I</span>nipunyasiti, the WordPress blog, runs under one tagline: <i>thought of human being</i>. Its banner tells you to get out of your house and your mind, and the posts do just that. The newest, from April 2026, reads Mia Ballar’s <i>Shy Girl</i> as a story that finally lets women breathe.</p>
+      <p>The shelves are Society and Movies: film, culture, and what both say about how women are allowed to live. Long reads, written for people who still finish an article.</p>
+    </div>
+
+    <div class="fc-col fc-col2">
+      <p><span class="fc-drop">M</span>edium is where the shorter, stranger pieces go. Poems like <i>PADRE</i>. Fiction like <i>NORTH</i> and <i>Whirr and Vanish</i>. Personal essays called <i>Too Much ESPRESSO</i> and <i>Hard to Get, Easy to Forget</i>.</p>
+      <p>Some titles are English, some Hungarian, some Arabic, and all of it is written the way she writes a caption: short lines, nothing wasted. The same ear for a sentence runs through the client work above.</p>
+    </div>
+
+    <div class="fc-cards">
+      <a class="fc-card" href="https://inipunyasiti.wordpress.com" target="_blank" rel="noopener">
+        <span class="fc-k">WordPress · Blog</span>
+        <b>Inipunyasiti</b>
+        <span class="fc-s">Thought of human being. Latest: <i>Shy Girl by Mia Ballar</i>, Apr 2026.</span>
+        <span class="fc-go">Read the blog ↗</span>
+      </a>
+      <a class="fc-card fc-card2" href="https://medium.com/@inipunyasiti" target="_blank" rel="noopener">
+        <span class="fc-k">Medium · @inipunyasiti</span>
+        <b>10+ stories</b>
+        <span class="fc-s">PADRE · NORTH · JOYRIDE · Too Much ESPRESSO · Whirr and Vanish</span>
+        <span class="fc-go">Read on Medium ↗</span>
+      </a>
+    </div>
+
+    <h2 class="fc-title"><span class="fc-t1">WRITES</span><span class="fc-t2">AFTER HOURS</span></h2>
+    <span class="fc-folio">THE SITI ISSUE 25</span>
+  </section>
+
   <section class="back pageant" id="back" aria-label="Contact">
     <div class="pg-left">
       <img class="pg-main" src="w/me-main.webp" alt="Siti holding her cat, face covered by a red circle">
@@ -748,7 +847,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
         <span>inipunyasiti@gmail.com</span>
         <span>+62 812-2981-0288</span>
         <a href="https://www.linkedin.com/in/inipunyasiti/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://www.instagram.com/aintcherrycandy/" target="_blank" rel="noopener">@aintcherrycandy ↗</a>
       </div>
     </div>
   </section>
