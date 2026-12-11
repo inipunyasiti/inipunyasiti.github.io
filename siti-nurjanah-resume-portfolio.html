@@ -462,6 +462,16 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .fc-title{position:absolute;right:1.2%;top:2%;bottom:3%;margin:0;display:flex;gap:.04em;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--f-mast);font-weight:900;letter-spacing:-.02em;line-height:.82;z-index:2;font-size:clamp(40px,7.2vw,104px)}
 .fc-t1{color:#9BD23A;filter:url(#fcBrush)}
 .fc-t2{color:#8C8C8C;font-size:.62em;align-self:flex-start}
+.fc-col h4{margin:.9em 0 .3em;font-family:var(--f-mast);font-weight:900;font-size:1.15em;color:#D2251C}
+.fc-col1 h3{font-size:1.5em;text-align:left;line-height:1}
+.fc-col1 p{font-size:1.15em}
+.fc-quote{margin:0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:clamp(15px,1.6vw,23px);line-height:1.22;text-align:left;border-left:6px solid #D2251C;padding-left:.6em}
+.fc-t1,.fc-t2{white-space:nowrap}
+.fc-title{flex-direction:column!important;justify-content:flex-start}
+.fc-col1{background:#F7F3EA;padding:10px 12px;margin:-10px 0 0 -12px}
+.fc-title{font-size:clamp(28px,4.6vw,66px)!important}
+.fc-t2{font-size:1em!important}
+@media (max-width:860px){.fc-title{font-size:9.5vw!important;flex-direction:column!important}.fc-col1{margin:0;padding:0;background:none}.fc-quote{font-size:19px}}
 .fc-folio{position:absolute;left:59.5%;bottom:2.2%;font-size:10px;font-weight:900;letter-spacing:.04em;z-index:2}
 @media (max-width:860px){
 .face{aspect-ratio:auto;padding:64vw 18px 24px;display:flex;flex-direction:column;gap:16px}
@@ -779,7 +789,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   </section>
 
   <!-- BACK COVER -->
-  <section class="face" id="writing" aria-label="Writing: WordPress and Medium">
+  <section class="face" id="writing" aria-label="Off the clock, into the mind: writing on WordPress and Medium">
     <svg class="fc-paint" viewBox="0 0 1200 760" preserveAspectRatio="none" aria-hidden="true">
       <defs>
         <filter id="fcRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.09" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
@@ -813,17 +823,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
       </g>
     </svg>
 
-    <p class="fc-intro">Off the clock, Siti writes. Essays, poems and short fiction about women, movies, coffee and the odd business of being a person. Two homes: a WordPress blog and Medium. Read slow. See words. Go find your own!</p>
+    <p class="fc-intro">I write about women, cinema, coffee, desire, and the strange business of being alive. Essays, poems, and fiction for the curious and the occasionally lost. Two homes for wandering thoughts: WordPress and Medium.</p>
 
     <div class="fc-col fc-col1">
-      <h3>THE WRITING GETS ITS TURN</h3>
-      <p><span class="fc-drop">I</span>nipunyasiti, the WordPress blog, runs under one tagline: <i>thought of human being</i>. Its banner tells you to get out of your house and your mind, and the posts do just that. The newest, from April 2026, reads Mia Ballar’s <i>Shy Girl</i> as a story that finally lets women breathe.</p>
-      <p>The shelves are Society and Movies: film, culture, and what both say about how women are allowed to live. Long reads, written for people who still finish an article.</p>
+      <h3>WHERE WORDS WANDER</h3>
+      <h4>WordPress — Inipunyasiti</h4>
+      <p><span class="fc-drop">T</span>hought of human being. Notes on society, cinema, and the quiet rebellions of ordinary life.</p>
+      <h4>Medium</h4>
+      <p>Poems, fiction, and personal essays. Some things are better left between the lines.</p>
     </div>
 
     <div class="fc-col fc-col2">
-      <p><span class="fc-drop">M</span>edium is where the shorter, stranger pieces go. Poems like <i>PADRE</i>. Fiction like <i>NORTH</i> and <i>Whirr and Vanish</i>. Personal essays called <i>Too Much ESPRESSO</i> and <i>Hard to Get, Easy to Forget</i>.</p>
-      <p>Some titles are English, some Hungarian, some Arabic, and all of it is written the way she writes a caption: short lines, nothing wasted. The same ear for a sentence runs through the client work above.</p>
+      <blockquote class="fc-quote">“A life that was never quite real, a life long gone, slowly erased by the passing of years.”</blockquote>
     </div>
 
     <div class="fc-cards">
@@ -839,7 +850,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
       </a>
     </div>
 
-    <h2 class="fc-title"><span class="fc-t1">WRITES</span><span class="fc-t2">AFTER HOURS</span></h2>
+    <h2 class="fc-title"><span class="fc-t1">OFF THE CLOCK,</span><span class="fc-t2">INTO THE MIND.</span></h2>
     <span class="fc-folio">THE SITI ISSUE 25</span>
   </section>
 
