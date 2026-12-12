@@ -448,6 +448,30 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 header:has(.cover-cat){overflow:hidden}
 @media (prefers-reduced-motion:reduce){.cover-cat{animation:none}}
 </style>
+<style id="mljournal">
+.mljournal{--mb:#2340F0;background:#F4F1EA;color:#141414;margin:0 0 18px;padding:clamp(28px,4.4vw,64px)}
+.ml-head{display:grid;grid-template-columns:auto 1fr;gap:6px 40px;align-items:end;margin-bottom:clamp(22px,3vw,40px)}
+.ml-kick{grid-column:1/-1;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mb)}
+.ml-head h2{margin:0;font-family:var(--f-mast);font-weight:900;letter-spacing:-.05em;line-height:.84;font-size:clamp(52px,8vw,120px);color:var(--mb)}
+.ml-dek{margin:0;max-width:34em;font-weight:600;font-size:clamp(14px,1.2vw,17px);line-height:1.4}
+.ml-mine{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,28px)}
+.ml-big{display:flex;flex-direction:column;gap:8px;color:inherit;text-decoration:none;background:#fff;border:2px solid #141414;padding:0 0 16px}
+.ml-big img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-bottom:2px solid #141414;transition:filter .25s}
+.ml-big:hover img{filter:saturate(1.3) contrast(1.05)}
+.ml-big>span,.ml-big>b{padding:0 16px}
+.ml-meta{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mb);margin-top:6px}
+.ml-big b{font-family:var(--f-mast);font-weight:900;letter-spacing:-.02em;font-size:clamp(20px,2vw,28px);line-height:1.05}
+.ml-blurb{font-size:14px;line-height:1.45}
+.ml-go{font-weight:800;font-size:13px;color:#D2251C}
+.ml-sub{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:clamp(28px,3.6vw,48px) 0 14px;font-family:var(--f-mast);font-weight:900;font-size:clamp(18px,1.8vw,24px)}
+.ml-sub a{font-family:"Inter",Arial,sans-serif;font-size:13px;font-weight:800;color:#D2251C;text-decoration:none}
+.ml-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ml-tile{display:flex;flex-direction:column;gap:6px;color:inherit;text-decoration:none}
+.ml-tile img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border:1.5px solid #141414;transition:transform .2s,box-shadow .2s}
+.ml-tile:hover img{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--mb)}
+.ml-tile span{font-size:12px;font-weight:600;line-height:1.3}
+@media (max-width:860px){.ml-head{grid-template-columns:1fr}.ml-mine{grid-template-columns:1fr}.ml-grid{grid-template-columns:1fr 1fr}}
+</style>
 <style id="face">
 /* writing spread: 80s magazine, brush paint, vertical title */
 .face{position:relative;background:#F7F3EA;color:#141414;margin:0 0 18px;aspect-ratio:1200/760;overflow:hidden;font-family:"Inter",Arial,sans-serif}
@@ -795,6 +819,33 @@ header:has(.cover-cat){overflow:hidden}
   </section>
 
   <!-- BACK COVER -->
+  <section class="mljournal" id="articles" aria-label="Articles and cover art for Monolit Labs">
+    <div class="ml-head">
+      <span class="ml-kick">Monolit Labs · Journal · 2026</span>
+      <h2>BYLINES<br>&amp; COVERS</h2>
+      <p class="ml-dek">Two articles written by me, and the cover art for every article on monolitlabs.ai/articles. One blue, one paper texture, one idea per image.</p>
+    </div>
+    <div class="ml-mine">
+      <a class="ml-big" href="https://monolitlabs.ai/articles/why-your-cro-problem-might-be-an-operations-issue" target="_blank" rel="noopener"><img src="w/mla-8.webp" alt="Cover art for Your CRO Problem Might Be an Operations Issue" loading="lazy"><span class="ml-meta">25 Sep 2026 · 4 min read · Words + cover by Siti</span><b>Your CRO Problem Might Be an Operations Issue</b><span class="ml-blurb">Why the leak is often after the click: disconnected systems, manual steps and slow follow-ups lose leads that already converted.</span><span class="ml-go">Read the article ↗</span></a>
+      <a class="ml-big" href="https://monolitlabs.ai/articles/system-design-a-practical-guide-to-building-better" target="_blank" rel="noopener"><img src="w/mla-10.webp" alt="Cover art for System Design: A Guide to Smarter Business Systems" loading="lazy"><span class="ml-meta">11 Sep 2026 · 5 min read · Words + cover by Siti</span><b>System Design: A Guide to Smarter Business Systems</b><span class="ml-blurb">Software, data, workflows, automation and AI designed as one connected system, not a pile of separate tools.</span><span class="ml-go">Read the article ↗</span></a>
+    </div>
+    <h3 class="ml-sub">All 12 covers, designed by me <a href="https://monolitlabs.ai/articles" target="_blank" rel="noopener">See the journal ↗</a></h3>
+    <div class="ml-grid">
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/what-is-sovereign-ai-for-your-business-in-the-future" target="_blank" rel="noopener"><img src="w/mla-1.webp" alt="Cover art for What is Sovereign AI For Your Business in The Future?" loading="lazy"><span>What is Sovereign AI For Your Business in The Future?</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/4-human-skills-ai-can-t-replace-and-how-to-build-them" target="_blank" rel="noopener"><img src="w/mla-2.webp" alt="Cover art for 4 Human Skills AI Can&#x27;t Replace and How to Build Them" loading="lazy"><span>4 Human Skills AI Can&#x27;t Replace and How to Build Them</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/build-buy-or-connect-how-to-choose-the-right-software-fix" target="_blank" rel="noopener"><img src="w/mla-3.webp" alt="Cover art for Build, Buy, or Connect? How to Choose the Right Software" loading="lazy"><span>Build, Buy, or Connect? How to Choose the Right Software</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/bali-ai-agency-that-knows-when-you-don-t-need-ai" target="_blank" rel="noopener"><img src="w/mla-4.webp" alt="Cover art for Bali AI Agency That Knows When You Don&#x27;t Need AI" loading="lazy"><span>Bali AI Agency That Knows When You Don&#x27;t Need AI</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/ai-customer-service-lessons-from-klarna-in-2025" target="_blank" rel="noopener"><img src="w/mla-5.webp" alt="Cover art for AI Customer Service Lessons From Klarna in 2025" loading="lazy"><span>AI Customer Service Lessons From Klarna in 2025</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/ai-mistakes-bali-hospitality" target="_blank" rel="noopener"><img src="w/mla-6.webp" alt="Cover art for AI Mistakes in Bali Hospitality: 5 Fixes" loading="lazy"><span>AI Mistakes in Bali Hospitality: 5 Fixes</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/everyone-is-using-ai-but-is-your-operation-ready-for-it" target="_blank" rel="noopener"><img src="w/mla-7.webp" alt="Cover art for Everyone Is Using AI. But Is Your Operation Ready for It?" loading="lazy"><span>Everyone Is Using AI. But Is Your Operation Ready for It?</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/why-your-cro-problem-might-be-an-operations-issue" target="_blank" rel="noopener"><img src="w/mla-8.webp" alt="Cover art for Your CRO Problem Might Be an Operations Issue" loading="lazy"><span>Your CRO Problem Might Be an Operations Issue</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/why-your-business-needs-an-ai-software-house" target="_blank" rel="noopener"><img src="w/mla-9.webp" alt="Cover art for Why Your Business Needs an AI Software House" loading="lazy"><span>Why Your Business Needs an AI Software House</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/system-design-a-practical-guide-to-building-better" target="_blank" rel="noopener"><img src="w/mla-10.webp" alt="Cover art for System Design: A Guide to Smarter Business Systems" loading="lazy"><span>System Design: A Guide to Smarter Business Systems</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/how-ai-takes-the-repetitive-work-out-of-property-management" target="_blank" rel="noopener"><img src="w/mla-11.webp" alt="Cover art for How AI Takes the Repetitive Work Out of Property Management" loading="lazy"><span>How AI Takes the Repetitive Work Out of Property Management</span></a>
+        <a class="ml-tile" href="https://monolitlabs.ai/articles/what-should-you-automate-first-in-your-business" target="_blank" rel="noopener"><img src="w/mla-12.webp" alt="Cover art for What Should You Automate First in Your Business?" loading="lazy"><span>What Should You Automate First in Your Business?</span></a>
+    </div>
+  </section>
+
   <section class="face" id="writing" aria-label="Off the clock, into the mind: writing on WordPress and Medium">
     <svg class="fc-paint" viewBox="0 0 1200 760" preserveAspectRatio="none" aria-hidden="true">
       <defs>
