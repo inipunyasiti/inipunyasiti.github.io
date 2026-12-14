@@ -495,6 +495,23 @@ header:has(.cover-cat){overflow:hidden}
 .back.pageant .pg-contact span,.back.pageant .pg-contact a{font-size:clamp(16px,1.5vw,21px)!important;padding:12px 18px!important;background:#FDFBF3!important;color:#111!important;border:2px solid #111!important;font-weight:800!important}
 .back.pageant .pg-contact{gap:10px!important}
 </style>
+<style id="neat">
+/* features: clean image banners, tags + stats moved under */
+.feat .art.pic{background:var(--img) center/cover no-repeat!important;min-height:0!important;aspect-ratio:16/9;padding:0!important;border-bottom:2px solid #141414}
+.feat.third .art.pic,.feat.third .art.piano{aspect-ratio:4/3}
+.feat.full .art.pic{aspect-ratio:21/8;background-position:center 75%!important}
+@media (max-width:760px){.feat .art.pic,.feat .art.piano,.feat.full .art.pic{aspect-ratio:16/9}}
+.feat .art .no{position:absolute;top:12px;left:12px;background:#141414;color:#fff!important;padding:4px 8px;font-size:10.5px;line-height:1}
+.feat .art.piano{min-height:0!important;aspect-ratio:16/9;align-items:flex-end;padding:22px!important}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:2px 0 4px}
+.chips .lbl{background:#fff!important;color:#141414!important;border:1.5px solid #141414!important;border-radius:0;font-size:10.5px;padding:4px 9px}
+.chips .lbl.solid{background:#141414!important;color:#fff!important}
+.chips a.lbl:hover{background:#D2251C!important;border-color:#D2251C!important;color:#fff!important}
+.chips .stat{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;width:100%;margin-bottom:2px}
+.chips .stat .huge{font-family:var(--f-mast)!important;font-weight:900!important;letter-spacing:-.04em;font-size:clamp(34px,3.2vw,46px)!important;color:#D2251C!important;text-shadow:none!important;line-height:.9}
+.chips .stat .cap{background:none!important;padding:0!important;color:#141414!important;max-width:none;font-size:12px}
+.chips .stat .lbl{margin-left:auto}
+</style>
 <style id="face">
 /* writing spread: 80s magazine, brush paint, vertical title */
 .face{position:relative;background:#F7F3EA;color:#141414;margin:0 0 18px;aspect-ratio:1200/760;overflow:hidden;font-family:"Inter",Arial,sans-serif}
@@ -649,10 +666,10 @@ header:has(.cover-cat){overflow:hidden}
 
     <div class="feats">
       <article class="feat full">
-        <div class="art pic" style="--img:url(w/kosny-2.webp)"><span class="no mono">No.01</span>
-          <span class="lbl solid">Google Ads</span><span class="lbl solid">Meta Ads</span><span class="lbl">Creative testing</span><span class="lbl">Reporting</span><span class="lbl">Client decks</span></div>
+        <div class="art pic" style="--img:url(w/kosny-2.webp)"><span class="no mono">No.01</span></div>
         <div class="txt">
           <div class="where">Kosny · Freelance · until Oct 2026</div>
+          <div class="chips"><span class="lbl solid">Google Ads</span><span class="lbl solid">Meta Ads</span><span class="lbl">Creative testing</span><span class="lbl">Reporting</span><span class="lbl">Client decks</span></div>
           <h3>Google and Meta ads, from creative to client report</h3>
           <ul><li>Ran and analysed Google Ads and Meta Ads campaigns</li><li>Proposed ad creative and ran Meta creative tests across product lines</li><li>Turned performance data into client-ready presentations</li></ul>
           <div class="kshots" aria-label="Kosny ad creatives"><a href="w/kosny-1.webp" target="_blank" rel="noopener"><img src="w/kosny-1.webp" alt="Kosny ad creative: More Than a Fence, A Better Way to Live" loading="lazy"></a><a href="w/kosny-2.webp" target="_blank" rel="noopener"><img src="w/kosny-2.webp" alt="Kosny ad creative: A Cleaner Boundary, A Better First Impression" loading="lazy"></a><a href="w/kosny-3.webp" target="_blank" rel="noopener"><img src="w/kosny-3.webp" alt="Kosny ad creative: Love the Home. Hate the Fence?" loading="lazy"></a><a href="w/kosny-4.webp" target="_blank" rel="noopener"><img src="w/kosny-4.webp" alt="Kosny ad creative: More Than A Fence. A Stronger First Impression." loading="lazy"></a><a href="w/kosny-5.webp" target="_blank" rel="noopener"><img src="w/kosny-5.webp" alt="Kosny ad creative: Privacy Looks Better Here." loading="lazy"></a><a href="w/kosny-6.webp" target="_blank" rel="noopener"><img src="w/kosny-6.webp" alt="Kosny ad creative: Built for Better Spaces." loading="lazy"></a><a href="w/kosny-7.webp" target="_blank" rel="noopener"><img src="w/kosny-7.webp" alt="Kosny ad creative: Beautiful Spaces Start Here" loading="lazy"></a></div>
@@ -660,11 +677,10 @@ header:has(.cover-cat){overflow:hidden}
         </div>
       </article>
       <article class="feat">
-        <div class="art pic" style="--img:url(w/o013.webp)"><span class="no mono">No.02</span>
-          <span class="lbl">Social posts</span><span class="lbl">Ad creatives</span><span class="lbl">Brand materials</span><span class="lbl">Meta Ads</span>
-          </div>
+        <div class="art pic" style="--img:url(w/o013.webp)"><span class="no mono">No.02</span></div>
         <div class="txt">
           <div class="where">Monolit Labs · Jul 2026 – now</div>
+          <div class="chips"><span class="lbl">Social posts</span><span class="lbl">Ad creatives</span><span class="lbl">Brand materials</span><span class="lbl">Meta Ads</span></div>
           <h3>Design and campaigns for an AI operations company</h3>
           <ul><li>Social posts, ad creatives and branding materials</li><li>Campaign planning, scheduling and creative direction</li><li>Meta Ads targeting, creative testing and SEO</li></ul>
           <a class="go" href="https://www.linkedin.com/company/monolit-labs/posts/?feedView=all" target="_blank" rel="noopener">Monolit Labs on LinkedIn ↗</a>
@@ -673,10 +689,10 @@ header:has(.cover-cat){overflow:hidden}
       </article>
 
       <article class="feat">
-        <div class="art pic tt" style="--img:url(w/teatherapy-site.webp)"><span class="no mono">No.03</span>
-          <span class="lbl solid">Shopline</span><a class="lbl link" href="https://shopee.sg/Tea-Therapy-Flora-Tea-Bloom-Peony-Antioxidant-Rich-Floral-Infusion-i.1418509018.24039274642" target="_blank" rel="noopener">Shopee SG ↗</a><a class="lbl link" href="https://www.lazada.sg/shop/omiyn4a6/" target="_blank" rel="noopener">Lazada SG ↗</a><span class="lbl">Amazon SG</span><span class="lbl">Meta + Google Ads</span></div>
+        <div class="art pic tt" style="--img:url(w/teatherapy-site.webp)"><span class="no mono">No.03</span></div>
         <div class="txt">
           <div class="where">Tea Therapy Singapore · Dec 2024 – Sep 2026</div>
+          <div class="chips"><span class="lbl solid">Shopline</span><a class="lbl link" href="https://shopee.sg/Tea-Therapy-Flora-Tea-Bloom-Peony-Antioxidant-Rich-Floral-Infusion-i.1418509018.24039274642" target="_blank" rel="noopener">Shopee SG ↗</a><a class="lbl link" href="https://www.lazada.sg/shop/omiyn4a6/" target="_blank" rel="noopener">Lazada SG ↗</a><span class="lbl">Amazon SG</span><span class="lbl">Meta + Google Ads</span></div>
           <h3>A tea brand's whole online shop, from listing to ROAS</h3>
           <ul><li>Shopline store plus three marketplaces: listings, pricing, promos</li><li>Meta and Google Ads with GA4 and GTM tracking, A/B tests</li><li>Email in ActiveCampaign and Apollo; influencer campaigns</li></ul>
           <a class="go" href="https://teatherapy.com.sg" target="_blank" rel="noopener">teatherapy.com.sg ↗</a>
@@ -686,20 +702,20 @@ header:has(.cover-cat){overflow:hidden}
       </article>
 
       <article class="feat third">
-        <div class="art pic" style="--img:url(w/n002.webp)"><span class="no mono">No.04</span>
-          <div class="stat"><span class="huge">×3</span><span class="cap">brands at once</span></div></div>
+        <div class="art pic" style="--img:url(w/n002.webp)"><span class="no mono">No.04</span></div>
         <div class="txt">
           <div class="where">Sep 2025 – Apr 2026</div>
+          <div class="chips"><div class="stat"><span class="huge">×3</span><span class="cap">brands at once</span></div></div>
           <h3>Nabe Coffee, Jogja Padel &amp; Majja Decospace</h3>
           <p>Creative direction, reels, KOL partnerships, Meta Ads and community events. Nabe has four branches.</p>
         </div>
       </article>
 
       <article class="feat third">
-        <div class="art pic" style="--img:url(w/t053.webp)"><span class="no mono">No.05</span>
-          <div class="stat"><span class="huge">26K</span><span class="cap">monthly engagement, 0 ads</span></div></div>
+        <div class="art pic" style="--img:url(w/t053.webp)"><span class="no mono">No.05</span></div>
         <div class="txt">
           <div class="where">Toko Buku Yang Tau · 2025</div>
+          <div class="chips"><div class="stat"><span class="huge">26K</span><span class="cap">monthly engagement, 0 ads</span></div></div>
           <h3>An indie bookshop grown on organic content</h3>
           <p>15 publisher partners, a Cargo site and IDR 3M+ in sales from March to July.</p>
           <a class="go" href="https://www.edsu-house.com/tokobuku" target="_blank" rel="noopener">edsu-house.com/tokobuku ↗</a>
@@ -717,22 +733,22 @@ header:has(.cover-cat){overflow:hidden}
       </article>
 
       <article class="feat">
-        <div class="art pic" style="--img:url(w/f003.webp)"><span class="no mono">No.07</span>
-          <div class="stat"><span class="huge">14</span><span class="cap">creative briefs</span></div>
-          <span class="lbl">Eryka + Kedai · 7</span><span class="lbl">FerbeTech · 7</span></div>
+        <div class="art pic" style="--img:url(w/f003.webp)"><span class="no mono">No.07</span></div>
         <div class="txt">
           <div class="where">Freelance · Jul – Aug 2026</div>
+          <div class="chips"><div class="stat"><span class="huge">14</span><span class="cap">creative briefs</span></div>
+          <span class="lbl">Eryka + Kedai · 7</span><span class="lbl">FerbeTech · 7</span></div>
           <h3>Briefs for a café, a personal brand and a cybersecurity firm</h3>
           <ul><li>Audience and competitor research, content pillars, brand voice</li><li>Goals, story angle, messaging, visual direction and formats per brief</li><li>Technical security topics turned into plain, scroll-stopping posts</li></ul>
         </div>
       </article>
 
       <article class="feat">
-        <div class="art pic" style="--img:url(w/q001.webp)"><span class="no mono">No.08</span>
-          <div class="stat"><span class="huge">10K</span><span class="cap">monthly visitors</span></div>
-          <div class="stat"><span class="huge">+30%</span><span class="cap">engagement</span></div></div>
+        <div class="art pic" style="--img:url(w/q001.webp)"><span class="no mono">No.08</span></div>
         <div class="txt">
           <div class="where">OPTIMA Media &amp; Advertising · Mar 2024 – Mar 2025</div>
+          <div class="chips"><div class="stat"><span class="huge">10K</span><span class="cap">monthly visitors</span></div>
+          <div class="stat"><span class="huge">+30%</span><span class="cap">engagement</span></div></div>
           <h3>SEO and editorial content that ranks</h3>
           <ul><li>On-page, off-page and technical SEO with Search Console, Ahrefs, SEMrush</li><li>Research-led creative concepts that lifted engagement 30%, plus KOL handling</li><li>375+ articles for CampusNet and DietPartner, from intern to editor</li></ul>
           <a class="go" href="https://campusnet.news/author/siti-nurjanah/" target="_blank" rel="noopener">Read her CampusNet articles ↗</a>
@@ -793,8 +809,8 @@ header:has(.cover-cat){overflow:hidden}
       <div class="item"><span class="idx">02</span><div><h3>Graphic Designer &amp; Marketing Executive</h3><div class="org">Monolit Labs</div><div class="date">Jul 2026 – now</div><p>Graphic assets, social campaigns, Meta Ads, SEO.</p><p class="links"><a href="https://www.linkedin.com/company/monolit-labs/posts/?feedView=all" target="_blank" rel="noopener">LinkedIn posts ↗</a> <a href="https://www.instagram.com/monolitlabs.ai/" target="_blank" rel="noopener">@monolitlabs.ai ↗</a></p></div></div>
       <div class="item wide"><span class="idx">03</span><div><h3>Marketing Assistant</h3><div class="org">Tea Therapy Singapore</div><div class="date">Dec 2024 – Sep 2026</div><p>E-commerce, marketplaces, paid ads, email, influencers.</p><a class="siteshot" href="https://teatherapy.com.sg" target="_blank" rel="noopener" aria-label="Open teatherapy.com.sg"><span class="b-top"><i></i><i></i><i></i><em>teatherapy.com.sg</em></span><img src="w/teatherapy-site.webp" alt="Tea Therapy Singapore homepage" loading="lazy"></a><p class="links"><a href="https://teatherapy.com.sg" target="_blank" rel="noopener">teatherapy.com.sg ↗</a> <a href="https://shopee.sg/Tea-Therapy-Flora-Tea-Bloom-Peony-Antioxidant-Rich-Floral-Infusion-i.1418509018.24039274642" target="_blank" rel="noopener">Shopee SG ↗</a> <a href="https://www.lazada.sg/shop/omiyn4a6/" target="_blank" rel="noopener">Lazada SG ↗</a></p></div></div>
       <div class="item wide"><span class="idx">04</span><div><h3>Marketing Coordination</h3><div class="org">Just Skin Australia (project)</div><div class="date">Feb – Jun 2026</div><p>Multi-account campaigns on LinkedIn, Facebook and Instagram; CRM and reporting.</p><a class="siteshot" href="https://justskin.com.au" target="_blank" rel="noopener" aria-label="Open justskin.com.au"><span class="b-top"><i></i><i></i><i></i><em>justskin.com.au</em></span><img src="w/justskin-site.webp" alt="Just Skin Treatment Clinic homepage" loading="lazy"></a><div class="jvids" aria-label="Just Skin short-form videos"><video src="w/justskin-1.mp4" poster="w/justskin-1.webp" controls muted playsinline preload="none"></video><video src="w/justskin-2.mp4" poster="w/justskin-2.webp" controls muted playsinline preload="none"></video><video src="w/justskin-3.mp4" poster="w/justskin-3.webp" controls muted playsinline preload="none"></video><video src="w/justskin-4.mp4" poster="w/justskin-4.webp" controls muted playsinline preload="none"></video><video src="w/justskin-5.mp4" poster="w/justskin-5.webp" controls muted playsinline preload="none"></video><video src="w/justskin-6.mp4" poster="w/justskin-6.webp" controls muted playsinline preload="none"></video><video src="w/justskin-7.mp4" poster="w/justskin-7.webp" controls muted playsinline preload="none"></video></div><p class="kcap mono">Short-form videos for Just Skin · tap to play</p><p class="links"><a href="https://justskin.com.au" target="_blank" rel="noopener">justskin.com.au ↗</a> <a href="https://www.instagram.com/justskin.au/" target="_blank" rel="noopener">@justskin.au ↗</a></p></div></div>
-      <div class="item"><span class="idx">05</span><div><h3>Creative Specialist / Content Lead</h3><div class="org">Nabe · Jogja Padel · Majja Decospace</div><div class="date">Sep 2025 – Apr 2026</div><p>Creative direction, KOL, ads and events for three brands.</p></div></div>
-      <div class="item"><span class="idx">06</span><div><h3>Sales and Marketing</h3><div class="org">Toko Buku Yang Tau (EDSU)</div><div class="date">Jan – Jul 2025</div><p>Organic social, publisher partnerships, website, inventory.</p><p class="links"><a href="https://www.edsu-house.com/tokobuku" target="_blank" rel="noopener">edsu-house.com/tokobuku ↗</a> <a href="https://www.instagram.com/tokobukuyangtau/" target="_blank" rel="noopener">@tokobukuyangtau ↗</a></p></div></div>
+      <div class="item wide"><span class="idx">05</span><div><h3>Creative Specialist / Content Lead</h3><div class="org">Nabe · Jogja Padel · Majja Decospace</div><div class="date">Sep 2025 – Apr 2026</div><p>Creative direction, KOL, ads and events for three brands.</p></div></div>
+      <div class="item wide"><span class="idx">06</span><div><h3>Sales and Marketing</h3><div class="org">Toko Buku Yang Tau (EDSU)</div><div class="date">Jan – Jul 2025</div><p>Organic social, publisher partnerships, website, inventory.</p><a class="siteshot" href="https://www.edsu-house.com/tokobuku" target="_blank" rel="noopener" aria-label="Open edsu-house.com/tokobuku"><span class="b-top"><i></i><i></i><i></i><em>edsu-house.com/tokobuku</em></span><img src="w/tokobuku-site.webp" alt="Toko Buku Yang Tau page on the EDSU House website" loading="lazy"></a><p class="links"><a href="https://www.edsu-house.com/tokobuku" target="_blank" rel="noopener">edsu-house.com/tokobuku ↗</a> <a href="https://www.instagram.com/tokobukuyangtau/" target="_blank" rel="noopener">@tokobukuyangtau ↗</a></p></div></div>
       <div class="item wide"><span class="idx">07</span><div><h3>4 roles in 1 year 1 month</h3><div class="org">OPTIMA Media &amp; Advertising · Remote</div><div class="date">Mar 2024 – Mar 2025</div>
         <ul class="sub">
           <li><b>SEO Specialist</b> · Part-time · Jan – Mar 2025<br>Keyword research, on-page and off-page SEO, metadata and internal linking, technical SEO (speed, mobile, structured data), competitor analysis. Search Console, GA, Ahrefs, SEMrush.</li>
